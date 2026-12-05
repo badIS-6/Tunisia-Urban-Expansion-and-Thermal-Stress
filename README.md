@@ -54,6 +54,7 @@ A single line graph illustrates the evolution of total built-up surface across t
 <img width="401" height="251" alt="image" src="https://github.com/user-attachments/assets/899c31d2-535a-455f-a3c1-c3b41fc1e4e7" />
 
 A separate urban-expansion layer is calculated from the positive difference between the 2000 and 2020 built-up surface datasets. Negative differences are excluded to highlight locations where built-up surface increased during the study period.
+
 <img width="416" height="621" alt="image" src="https://github.com/user-attachments/assets/0e0b7ba0-1362-4d03-b151-4b226309f653" />
 
 The urban-expansion calculation is:
@@ -76,6 +77,7 @@ The resulting map represents median summer land-surface temperature rather than 
 <img width="416" height="621" alt="image" src="https://github.com/user-attachments/assets/f5968b1d-137c-4731-82e8-13ed9ba6a483" />
 
 ### **3. Summer Thermal Stress Indicator**
+
 <img width="712" height="658" alt="image" src="https://github.com/user-attachments/assets/d7bf8ffe-a52b-42af-97b1-7a02c2381758" />
 
 A normalized thermal indicator is derived directly from the summer median land-surface temperature using the following formula:
