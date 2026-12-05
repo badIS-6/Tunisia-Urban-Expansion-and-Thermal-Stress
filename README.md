@@ -1,6 +1,6 @@
 # Tunisia Urban Expansion and Thermal Stress
 
-Cloud-based project that examines the relationship between **urban growth** and **environmental conditions** across Tunisia. It combines historical built-up surface data, Landsat summer land-surface temperature, elevation, slope and historical surface-water occurrence.
+Cloud-based project that examines the relationship between **urban growth** and **environmental conditions** across Tunisia. It combines historical built-up surface data, Landsat summer land-surface temperature, elevation, slope and historical surface-water occurrence..
 
 This is a national-scale screening. It answers 3 questions:
 
